@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug:*)",
+      "WebSearch",
+      "Bash(echo:*)",
+      "Bash(./gradlew:*)",
+      "Bash(cat:*)"
+    ]
+  }
+}

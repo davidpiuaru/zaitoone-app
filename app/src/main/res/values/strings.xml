@@ -1,0 +1,81 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Meniu Restaurant 3D</string>
+
+    <!-- MainActivity -->
+    <string name="search_hint">Caută preparate…</string>
+    <string name="no_dishes_found">Nu s-au găsit preparate</string>
+    <string name="loading">Se încarcă…</string>
+    <string name="error_loading_data">Eroare la încărcarea datelor</string>
+
+    <!-- Categories -->
+    <string name="category_all">Toate</string>
+    <string name="category_appetizers">Aperitive</string>
+    <string name="category_soups">Supe și Ciorbe</string>
+    <string name="category_main_courses">Feluri Principale</string>
+    <string name="category_sides">Garnituri</string>
+    <string name="category_salads">Salate</string>
+    <string name="category_desserts">Deserturi</string>
+    <string name="category_beverages">Băuturi</string>
+
+    <!-- Dish Card -->
+    <string name="dish_image">Imagine preparat</string>
+    <string name="view_3d">Vizualizare 3D</string>
+    <string name="unavailable">Indisponibil</string>
+    <string name="new_dish">Nou</string>
+
+    <!-- DishDetailActivity -->
+    <string name="view_3d_model">Vizualizare Model 3D</string>
+    <string name="reset_view">Resetare Cameră</string>
+    <string name="toggle_info">Arată/Ascunde Informații</string>
+    <string name="loading_model">Se încarcă modelul 3D…</string>
+    <string name="error_loading_model">Eroare la încărcarea modelului 3D</string>
+    <string name="retry">Încearcă din nou</string>
+    <string name="error">Eroare</string>
+
+    <!-- Gesture Instructions -->
+    <string name="gesture_instructions">• Rotire: Glisează\n• Zoom: Pinch\n• Resetare: Buton Reset</string>
+
+    <!-- Info Panel -->
+    <string name="description">Descriere</string>
+    <string name="ingredients">Ingrediente</string>
+    <string name="allergens">Alergeni</string>
+    <string name="preparation_time">Timp preparare</string>
+    <string name="serving_size">Porție</string>
+    <string name="price">Preț</string>
+
+    <!-- Time Units -->
+    <string name="minutes_short">min</string>
+    <string name="hours_short">ore</string>
+
+    <!-- Messages -->
+    <string name="dish_added">Preparat adăugat</string>
+    <string name="dish_updated">Preparat actualizat</string>
+    <string name="dish_deleted">Preparat șters</string>
+    <string name="model_not_found">Modelul 3D nu a fost găsit</string>
+    <string name="check_model_files">Verifică fișierele GLB în folder-ul assets/models/</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_dish_thumbnail">Miniatură preparat</string>
+    <string name="content_description_category_chip">Filtru categorie</string>
+    <string name="content_description_3d_viewer">Vizualizator 3D preparat</string>
+
+    <!-- Error Messages -->
+    <string name="error_database">Eroare la accesarea bazei de date</string>
+    <string name="error_network">Eroare de rețea</string>
+    <string name="error_generic">A apărut o eroare. Te rugăm să încerci din nou.</string>
+
+    <!-- Empty States -->
+    <string name="no_dishes_in_category">Nu există preparate în această categorie</string>
+    <string name="no_search_results">Nu s-au găsit rezultate pentru căutarea ta</string>
+    <string name="try_different_search">Încearcă un alt termen de căutare</string>
+
+    <!-- Buttons -->
+    <string name="ok">OK</string>
+    <string name="cancel">Anulează</string>
+    <string name="delete">Șterge</string>
+    <string name="edit">Editează</string>
+    <string name="save">Salvează</string>
+    <string name="close">Închide</string>
+
+</resources>
