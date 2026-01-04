@@ -8,18 +8,18 @@
     android:background="@color/background"
     tools:context=".MainActivity">
 
-    <!-- Top Bar cu Logo și Căutare -->
+    <!-- Top Bar cu Logo și Căutare - Zaitoone Dark Style -->
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:background="@color/primary"
-        android:elevation="4dp"
+        android:background="@color/card_background"
+        android:elevation="0dp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:title="@string/app_name"
-        app:titleTextColor="@color/white" />
+        app:titleTextColor="@color/primary" />
 
     <!-- Bară de Căutare -->
     <com.google.android.material.search.SearchBar
