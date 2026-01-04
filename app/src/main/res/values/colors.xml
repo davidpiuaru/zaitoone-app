@@ -1,46 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Primary Colors - Culori calde pentru restaurant -->
-    <color name="primary">#D84315</color>          <!-- Deep Orange 800 - culoare caldă -->
-    <color name="primary_dark">#BF360C</color>     <!-- Deep Orange 900 -->
-    <color name="primary_light">#FF6E40</color>    <!-- Deep Orange A200 -->
+    <!-- Zaitoone Brand Colors - Premium Restaurant Theme -->
+    <color name="primary">#E6C2A1</color>          <!-- Bej cald auriu - culoare principală Zaitoone -->
+    <color name="primary_dark">#D4AF8E</color>     <!-- Bej mai închis -->
+    <color name="primary_light">#F5D9C4</color>    <!-- Bej deschis -->
 
     <!-- Accent Color -->
-    <color name="accent">#FFA726</color>           <!-- Orange 400 - accent cald -->
+    <color name="accent">#FF2244</color>           <!-- Roșu aprins Zaitoone - accent vibrant -->
 
-    <!-- Background Colors -->
-    <color name="background">#FAFAFA</color>       <!-- Fundal alb-gri deschis -->
-    <color name="background_dark">#121212</color>  <!-- Fundal dark pentru 3D viewer -->
-    <color name="card_background">#FFFFFF</color>  <!-- Fundal card-uri -->
+    <!-- Background Colors - Dark Premium Theme -->
+    <color name="background">#141414</color>       <!-- Negru închis elegant - fundal principal -->
+    <color name="background_dark">#0C0C0C</color>  <!-- Negru profund pentru 3D viewer -->
+    <color name="card_background">#181818</color>  <!-- Negru gri pentru card-uri -->
 
-    <!-- Text Colors -->
-    <color name="text_primary">#212121</color>     <!-- Text principal - gri foarte închis -->
-    <color name="text_secondary">#757575</color>   <!-- Text secundar - gri mediu -->
-    <color name="text_hint">#BDBDBD</color>        <!-- Hint text - gri deschis -->
+    <!-- Text Colors - Light on Dark -->
+    <color name="text_primary">#FFFFFF</color>     <!-- Alb pentru text principal -->
+    <color name="text_secondary">#BCBCBC</color>   <!-- Gri mediu pentru text secundar -->
+    <color name="text_hint">#AAA9AD</color>        <!-- Gri neutru pentru hint -->
 
     <!-- Surface Colors -->
-    <color name="surface">#FFFFFF</color>
-    <color name="surface_variant">#F5F5F5</color>
+    <color name="surface">#181818</color>          <!-- Surface dark -->
+    <color name="surface_variant">#1F1F1F</color>  <!-- Surface variant dark -->
 
     <!-- Component Colors -->
-    <color name="divider">#E0E0E0</color>          <!-- Linii separator -->
-    <color name="ripple_color">#20000000</color>   <!-- Efect ripple -->
-    <color name="image_placeholder">#EEEEEE</color> <!-- Placeholder pentru imagini -->
+    <color name="divider">#2C2C2C</color>          <!-- Linii separator dark -->
+    <color name="ripple_color">#40E6C2A1</color>   <!-- Efect ripple cu primary color -->
+    <color name="image_placeholder">#1F1F1F</color> <!-- Placeholder pentru imagini dark -->
 
     <!-- Chip & Badge Colors -->
-    <color name="chip_background">#FFE0B2</color>  <!-- Orange 100 pentru chip-uri -->
-    <color name="chip_stroke">#FF9800</color>      <!-- Orange 500 -->
+    <color name="chip_background">#E6C2A140</color>  <!-- Primary transparent pentru chip-uri -->
+    <color name="chip_stroke">#E6C2A1</color>        <!-- Primary pentru stroke -->
 
     <!-- Status Colors -->
     <color name="success">#4CAF50</color>          <!-- Verde pentru succes -->
-    <color name="error">#F44336</color>            <!-- Roșu pentru erori -->
-    <color name="warning">#FF9800</color>          <!-- Portocaliu pentru avertizări -->
-    <color name="info">#2196F3</color>             <!-- Albastru pentru info -->
+    <color name="error">#FF2244</color>            <!-- Roșu Zaitoone pentru erori -->
+    <color name="warning">#E6C2A1</color>          <!-- Bej auriu pentru avertizări -->
+    <color name="info">#0099FF</color>             <!-- Albastru vibrant pentru info -->
 
-    <!-- Transparent Overlays -->
-    <color name="semi_transparent_dark">#80000000</color>   <!-- 50% transparent black -->
-    <color name="semi_transparent_light">#80FFFFFF</color>  <!-- 50% transparent white -->
-    <color name="overlay_dark">#CC000000</color>            <!-- 80% transparent black -->
+    <!-- Transparent Overlays - Dark Theme -->
+    <color name="semi_transparent_dark">#CC141414</color>   <!-- 80% transparent dark background -->
+    <color name="semi_transparent_light">#40FFFFFF</color>  <!-- 25% transparent white -->
+    <color name="overlay_dark">#E6141414</color>            <!-- 90% transparent black -->
 
     <!-- Standard Android Colors -->
     <color name="white">#FFFFFFFF</color>
