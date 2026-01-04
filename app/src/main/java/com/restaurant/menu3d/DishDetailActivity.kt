@@ -298,7 +298,7 @@ class DishDetailActivity : AppCompatActivity() {
                         touch-action="pan-y"
                         auto-rotate
                         rotation-per-second="30deg"
-                        min-camera-orbit="auto 0deg auto"
+                        min-camera-orbit="auto 10deg auto"
                         max-camera-orbit="auto 90deg auto"
                         loading="eager">
                     </model-viewer>
