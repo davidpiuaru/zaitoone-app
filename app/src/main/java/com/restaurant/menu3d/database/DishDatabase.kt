@@ -91,7 +91,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Ouă, Lactoză",
                     price = 42.00,
                     modelFileName = "placeholder-carbonara.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/placeholder-carbonara.jpg",
                     isAvailable = true,
                     preparationTime = 20,
                     servingSize = "350g"
@@ -104,7 +104,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Lactoză",
                     price = 48.00,
                     modelFileName = "placeholder-pappardelle-porcini.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/placeholder-pappardelle-porcini.jpg",
                     isAvailable = true,
                     preparationTime = 25,
                     servingSize = "350g"
@@ -117,7 +117,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Fructe de mare",
                     price = 52.00,
                     modelFileName = "placeholder-tagliolini-nero.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/placeholder-tagliolini-nero.jpg",
                     isAvailable = true,
                     preparationTime = 25,
                     servingSize = "350g"
@@ -130,7 +130,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Ouă, Lactoză",
                     price = 46.00,
                     modelFileName = "placeholder-tortelloni-neri.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/placeholder-tortelloni-neri.jpg",
                     isAvailable = true,
                     preparationTime = 20,
                     servingSize = "350g"
@@ -143,7 +143,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Ouă, Lactoză",
                     price = 44.00,
                     modelFileName = "placeholder-tortelloni-ricotta.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/placeholder-tortelloni-ricotta.jpg",
                     isAvailable = true,
                     preparationTime = 20,
                     servingSize = "350g"
@@ -156,7 +156,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Crustacee, Lactoză",
                     price = 50.00,
                     modelFileName = "gnocchi-ai-gamberi-zucchine.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/gnocchi-ai-gamberi-zucchine.jpg",
                     isAvailable = true,
                     preparationTime = 25,
                     servingSize = "350g"
@@ -169,7 +169,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Lactoză",
                     price = 42.00,
                     modelFileName = "gnocchi_alla_sorrentina.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/gnocchi_alla_sorrentina.jpg",
                     isAvailable = true,
                     preparationTime = 20,
                     servingSize = "350g"
@@ -182,7 +182,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Fructe de mare",
                     price = 54.00,
                     modelFileName = "tagliatelle-profumo-di-mare.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/tagliatelle-profumo-di-mare.jpg",
                     isAvailable = true,
                     preparationTime = 25,
                     servingSize = "350g"
@@ -195,7 +195,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Lactoză",
                     price = 46.00,
                     modelFileName = "tagliatelle-ragu-bolognese.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/tagliatelle-ragu-bolognese.jpg",
                     isAvailable = true,
                     preparationTime = 30,
                     servingSize = "350g"
@@ -208,7 +208,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Ouă, Lactoză",
                     price = 52.00,
                     modelFileName = "tortelloni-giganti ai-funghi-porcini.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/tortelloni-giganti-ai-funghi-porcini.jpg",
                     isAvailable = true,
                     preparationTime = 25,
                     servingSize = "350g"
@@ -221,7 +221,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Ouă, Lactoză, Nuci",
                     price = 48.00,
                     modelFileName = "fagottini-ai-formaggio-e-pere.glb",
-                    thumbnailPath = "drawable/thumbnail_pasta",
+                    thumbnailPath = "file:///android_asset/images/fagottini-ai-formaggio-e-pere.jpg",
                     isAvailable = true,
                     preparationTime = 25,
                     servingSize = "350g"
@@ -236,7 +236,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten",
                     price = 38.00,
                     modelFileName = "PULLED PORK SANDWICH.glb",
-                    thumbnailPath = "drawable/thumbnail_sandwich",
+                    thumbnailPath = "file:///android_asset/images/pulled-pork-sandwich.jpg",
                     isAvailable = true,
                     preparationTime = 15,
                     servingSize = "1 bucată"
@@ -249,7 +249,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten",
                     price = 42.00,
                     modelFileName = "brisket-sandwich.glb",
-                    thumbnailPath = "drawable/thumbnail_sandwich",
+                    thumbnailPath = "file:///android_asset/images/brisket-sandwich.jpg",
                     isAvailable = true,
                     preparationTime = 15,
                     servingSize = "1 bucată"
@@ -262,7 +262,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Ouă",
                     price = 32.00,
                     modelFileName = "tacchino-sandwich.glb",
-                    thumbnailPath = "drawable/thumbnail_sandwich",
+                    thumbnailPath = "file:///android_asset/images/tacchino-sandwich.jpg",
                     isAvailable = true,
                     preparationTime = 10,
                     servingSize = "1 bucată"
@@ -275,7 +275,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Lactoză",
                     price = 34.00,
                     modelFileName = "panini-bologna.glb",
-                    thumbnailPath = "drawable/thumbnail_sandwich",
+                    thumbnailPath = "file:///android_asset/images/panini-bologna.jpg",
                     isAvailable = true,
                     preparationTime = 10,
                     servingSize = "1 bucată"
@@ -288,7 +288,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Lactoză",
                     price = 32.00,
                     modelFileName = "panini-caprese.glb",
-                    thumbnailPath = "drawable/thumbnail_sandwich",
+                    thumbnailPath = "file:///android_asset/images/panini-caprese.jpg",
                     isAvailable = true,
                     preparationTime = 10,
                     servingSize = "1 bucată"
@@ -301,7 +301,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Gluten, Lactoză",
                     price = 38.00,
                     modelFileName = "panini-parma.glb",
-                    thumbnailPath = "drawable/thumbnail_sandwich",
+                    thumbnailPath = "file:///android_asset/images/parma-panini.jpg",
                     isAvailable = true,
                     preparationTime = 10,
                     servingSize = "1 bucată"
@@ -316,7 +316,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Fructe de mare",
                     price = 36.00,
                     modelFileName = "supa-midii.glb",
-                    thumbnailPath = "drawable/thumbnail_soup",
+                    thumbnailPath = "file:///android_asset/images/supa-midii.jpg",
                     isAvailable = true,
                     preparationTime = 20,
                     servingSize = "400ml"
@@ -329,7 +329,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "Lactoză, Ouă",
                     price = 26.00,
                     modelFileName = "bon-bon-tricolore.glb",
-                    thumbnailPath = "drawable/thumbnail_dessert",
+                    thumbnailPath = "file:///android_asset/images/bon-bon-tricolore.jpg",
                     isAvailable = true,
                     preparationTime = 10,
                     servingSize = "150g"
@@ -342,7 +342,7 @@ abstract class DishDatabase : RoomDatabase() {
                     allergens = "",
                     price = 48.00,
                     modelFileName = "limba-de-vita-cu-masline.glb",
-                    thumbnailPath = "drawable/thumbnail_other",
+                    thumbnailPath = "file:///android_asset/images/limba-de-vite-cu-masline.jpg",
                     isAvailable = true,
                     preparationTime = 35,
                     servingSize = "300g"

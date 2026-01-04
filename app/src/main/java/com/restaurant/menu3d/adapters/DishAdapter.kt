@@ -57,23 +57,9 @@ class DishAdapter(
             }
 
             // Încarcă imaginea thumbnail folosind Glide
-            // Suportă atât drawable resources (drawable/thumbnail_pasta) cât și căi de fișiere
-            val imageResource = if (dish.thumbnailPath.startsWith("drawable/")) {
-                // Încarcă drawable resource din res/drawable
-                val drawableName = dish.thumbnailPath.substringAfter("drawable/")
-                val resourceId = itemView.context.resources.getIdentifier(
-                    drawableName,
-                    "drawable",
-                    itemView.context.packageName
-                )
-                if (resourceId != 0) resourceId else R.drawable.ic_launcher_foreground
-            } else {
-                // Încarcă din calea specificată (assets, URL, etc.)
-                dish.thumbnailPath.ifEmpty { R.drawable.ic_launcher_foreground }
-            }
-
+            // Suportă file:///android_asset/ URI-uri pentru imagini din assets
             Glide.with(itemView.context)
-                .load(imageResource)
+                .load(dish.thumbnailPath)
                 .placeholder(R.drawable.ic_launcher_foreground)
                 .error(R.drawable.ic_launcher_foreground)
                 .diskCacheStrategy(DiskCacheStrategy.ALL)

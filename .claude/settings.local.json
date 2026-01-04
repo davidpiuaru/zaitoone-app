@@ -5,7 +5,8 @@
       "WebSearch",
       "Bash(echo:*)",
       "Bash(./gradlew:*)",
-      "Bash(cat:*)"
+      "Bash(cat:*)",
+      "Bash(git add:*)"
     ]
   }
 }
