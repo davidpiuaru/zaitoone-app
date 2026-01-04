@@ -289,7 +289,7 @@ class DishDetailActivity : AppCompatActivity() {
                     <!-- Import model-viewer component -->
                     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 
-                    <!-- Model Viewer - simplu cu rotire -->
+                    <!-- Model Viewer - cu limitare rotație verticală -->
                     <model-viewer
                         id="viewer"
                         src="$modelPath"
@@ -298,6 +298,8 @@ class DishDetailActivity : AppCompatActivity() {
                         touch-action="pan-y"
                         auto-rotate
                         rotation-per-second="30deg"
+                        min-camera-orbit="auto 0deg auto"
+                        max-camera-orbit="auto 90deg auto"
                         loading="eager">
                     </model-viewer>
 
